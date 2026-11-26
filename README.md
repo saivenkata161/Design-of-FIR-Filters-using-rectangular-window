@@ -33,6 +33,7 @@ clc; clear; close;
 subplot(2,1,2); plot(2*fr, hzm_dB); xlabel('Normalized Digital Frequency W'); ylabel('Magnitude in dB'); title('Frequency Response of FIR LPF using Rectangular Window');
 
 OUTPUT
+
 <img width="752" height="662" alt="image" src="https://github.com/user-attachments/assets/7afd43f4-95d4-4bb2-ac99-3484f6b77eae" />
 
 RESULT
